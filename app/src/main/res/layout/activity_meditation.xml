@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:app="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_margin="10dp"
+    android:orientation="vertical"
+    app:ignore="NamespaceTypo">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/heading"
+        android:text="@string/meditation_on_health_issues"
+        android:textColor="#FF9800"
+        android:textSize="40sp"
+        android:textStyle="normal"
+        android:textAlignment="center"/>
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        card_view:cardElevation="6dp"
+        card_view:cardCornerRadius="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="@string/hydrating_is_one_of_the_simplest_and_most_effective_ways_to_maintain_good_health_water_plays_a_vital_role_in_nearly_every_bodily_function_from_regulating_temperature_to_flushing_out_toxins_and_digestion_n_naim_to_drink_at_least_8_glasses_of_water_a_day_and_more_if_you_re_active_or_live_in_a_hot_climate_even_mild_dehydration_can_cause_fatigue_headaches_and_reduced_concentration"
+            android:textSize="16sp"
+            android:textColor="#000000"/>
+
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        card_view:cardCornerRadius="12dp"
+        card_view:cardElevation="6dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="@string/eating_a_balanced_diet_is_key_to_long_term_wellness_focus_on_incorporating_a_variety_of_whole_foods_like_fruits_vegetables_whole_grains_lean_proteins_and_healthy_fats_n_navoid_processed_foods_that_are_high_in_sugar_salt_and_unhealthy_oils_eating_mindfully_and_in_moderation_helps_support_weight_management_heart_health_and_energy_levels_throughout_the_day"
+            android:textSize="16sp"
+            android:textColor="#000000"/>
+    </androidx.cardview.widget.CardView>
+
+
+
+
+
+</LinearLayout>
